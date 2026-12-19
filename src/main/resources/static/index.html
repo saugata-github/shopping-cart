@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Good Things — Your cart</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Good Things home"><span class="brand-icon">✳</span> good things<span class="brand-dot">.</span></a>
+    <div class="topbar-right"><span class="topbar-note">A little joy, delivered.</span><a class="cart-link" href="#cart">Cart <span id="header-count">0</span></a></div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div><p class="eyebrow"><span>✦</span> THE GOOD STUFF, ALL IN ONE PLACE</p><h1>Your cart<span class="title-dot">.</span></h1><p class="intro-copy">A few little things to brighten your day.</p></div>
+      <div class="intro-stamp" aria-hidden="true"><span>MADE FOR</span><strong>everyday<br>joy ✳</strong></div>
+    </div>
+
+    <div class="layout">
+      <section class="cart-section" id="cart" aria-labelledby="cart-heading">
+        <div class="section-heading"><h2 id="cart-heading">Your picks <span id="item-count" class="count">0 items</span></h2><button class="text-button" id="clear-cart" type="button">Clear cart</button></div>
+        <div id="cart-items" class="cart-items" aria-live="polite"></div>
+        <p id="cart-message" class="notice" role="status"></p>
+        <div class="cart-footer"><a href="#shop">← &nbsp;Continue shopping</a><span>✳ &nbsp;Good choices, good vibes.</span></div>
+      </section>
+
+      <aside class="summary" aria-labelledby="summary-heading">
+        <p class="eyebrow">THE FINAL DETAILS</p>
+        <h2 id="summary-heading">Order summary</h2>
+        <div class="summary-lines"><div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><div><span>Shipping</span><strong id="shipping">$0.00</strong></div><div><span>Estimated tax</span><strong id="tax">$0.00</strong></div></div>
+        <div class="summary-total"><span>Total <small>USD</small></span><strong id="total">$0.00</strong></div>
+        <button id="checkout" class="checkout" type="button">Continue to checkout <span>↗</span></button>
+        <p class="checkout-note">🔒 &nbsp;Sample checkout — no payment is collected</p>
+        <div class="shipping-note"><span>✦</span><p><strong>A little extra joy</strong><br>Free shipping on orders over $100.</p></div>
+      </aside>
+    </div>
+
+    <section class="shop" id="shop" aria-labelledby="shop-heading">
+      <div class="shop-heading"><div><p class="eyebrow">A FEW MORE GOOD THINGS</p><h2 id="shop-heading">Something catch your eye?</h2></div><p>Thoughtful favorites for the everyday.</p></div>
+      <div id="products" class="products"></div>
+      <p id="products-error" class="error" role="alert"></p>
+    </section>
+  </main>
+  <footer><span class="brand footer-brand">✳ &nbsp;good things.</span><span>Made for the little moments. © Good Things</span></footer>
+</body>
+</html>
